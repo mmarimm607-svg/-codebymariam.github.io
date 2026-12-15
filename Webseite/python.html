@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programmieren · Mariam Mohamed</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/lab.css"></head>
+<body>
+<header><a class="logo" href="index.html" aria-label="Mariam Mohamed – Startseite">MM.</a>
+<nav><a href="index.html#projekte">Projekte</a><a href="ueber-mich.html">Über mich</a><a href="index.html#weg">Werdegang</a><a href="#kontakt">Kontakt</a></nav></header>
+<main>
+<div class="intro"><a href="index.html#projekte">← Alle Fächer</a><h1>Programmieren</h1></div><section><small>Portfolio-Demo · Python im Browser</small><h2>Acht Beine, acht Herzen</h2><p>Klick auf die rote Spinne. Wie viele kleine Herzspinnen schaffst du mit fünf Klicks?</p>
+<div id="nest"><button id="spider" aria-label="Herzspinnen freisetzen"><img src="images/herz.svg" alt=""></button><span id="count" aria-live="polite">0 Herzspinnen</span></div>
+<p>Eine Python-Schleife erzeugt bei jedem Klick acht Spinnen. Jede startet um 45 Grad versetzt. So bilden sie zusammen einen Kreis. CSS bewegt sie nach außen, während Python mitzählt und die Bilder danach wieder entfernt.</p>
+<details><summary>Python-Code ansehen</summary><pre>from browser import document, html, window
+
+anzahl = 0
+
+def verteilen(event):
+    global anzahl
+    for i in range(8):
+        kind = html.IMG(src=&quot;images/herz.svg&quot;, alt=&quot;&quot;, Class=&quot;baby&quot;)
+        kind.style.setProperty(&quot;--a&quot;, str(i * 45 + anzahl % 45) + &quot;deg&quot;)
+        document[&quot;nest&quot;] &lt;= kind
+        window.setTimeout(kind.remove, 1700)
+    anzahl += 8
+    document[&quot;count&quot;].text = f&quot;{anzahl} Herzspinnen&quot;
+
+document[&quot;spider&quot;].bind(&quot;click&quot;, verteilen)
+</pre></details>
+<script src="js/brython.min.js"></script><script type="text/python">from browser import document, html, window
+
+anzahl = 0
+
+def verteilen(event):
+    global anzahl
+    for i in range(8):
+        kind = html.IMG(src="images/herz.svg", alt="", Class="baby")
+        kind.style.setProperty("--a", str(i * 45 + anzahl % 45) + "deg")
+        document["nest"] <= kind
+        window.setTimeout(kind.remove, 1700)
+    anzahl += 8
+    document["count"].text = f"{anzahl} Herzspinnen"
+
+document["spider"].bind("click", verteilen)
+</script><script>window.addEventListener("load",()=>brython())</script></section></main>
+<footer id="kontakt"><small>Kontakt · Mariam Mohamed · Nürnberg</small>
+<h2>Schreib mir gerne.</h2>
+<a href="mailto:mmarimm607@gmail.com">mmarimm607@gmail.com ↗</a><br>
+<a href="tel:+4915112356500">+49 151 12356500</a></footer>
+</body></html>

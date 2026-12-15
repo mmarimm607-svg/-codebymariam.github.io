@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenbanken · Mariam Mohamed</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/lab.css"></head>
+<body>
+<header><a class="logo" href="index.html" aria-label="Mariam Mohamed – Startseite">MM.</a>
+<nav><a href="index.html#projekte">Projekte</a><a href="ueber-mich.html">Über mich</a><a href="index.html#weg">Werdegang</a><a href="#kontakt">Kontakt</a></nav></header>
+<main>
+<div class="intro"><a href="index.html#projekte">← Alle Fächer</a><h1>Datenbanken</h1></div><section><small>Portfolio-Demo · SQL mit SQLite</small><h2>Mein Projektarchiv</h2><p>Welche Arbeiten entstanden im Team? Wie viele Beispiele gibt es pro Fach? Wähle eine Abfrage oder ändere den SQL-Code selbst.</p>
+<div class="lab"><button class="preset" data-sql="SELECT titel FROM projekt WHERE team = 1;">Teamprojekte</button>
+<button class="preset" data-sql="SELECT titel, name AS fach FROM projekt JOIN fach ON fach.id = projekt.fach_id ORDER BY titel;">Projekte mit Fach</button>
+<button class="preset" data-sql="SELECT name, COUNT(*) AS anzahl FROM fach JOIN projekt ON fach.id = projekt.fach_id GROUP BY fach.id ORDER BY anzahl DESC;">Anzahl pro Fach</button>
+<label for="editor"><textarea id="editor" aria-label="SQL-Abfrage" rows="5" spellcheck="false">SELECT titel FROM projekt WHERE team = 1;</textarea></label>
+<button id="execute">SQL ausführen →</button><div id="results" aria-live="polite"></div></div>
+<h3>Die beiden Tabellen</h3><p><b>projekt</b> enthält titel, fach_id und team (1 für Teamarbeit, 0 für Einzelarbeit, NULL für unbekannt). <b>fach</b> enthält id und name. Mit JOIN lassen sich die Tabellen über fach_id und id verbinden.</p>
+<p>SQLite verarbeitet die Beispieldaten lokal im Browser. Pro Abfrage werden bis zu 100 Zeilen angezeigt.</p><script src="js/sql.js"></script></section></main>
+<footer id="kontakt"><small>Kontakt · Mariam Mohamed · Nürnberg</small>
+<h2>Schreib mir gerne.</h2>
+<a href="mailto:mmarimm607@gmail.com">mmarimm607@gmail.com ↗</a><br>
+<a href="tel:+4915112356500">+49 151 12356500</a></footer>
+</body></html>

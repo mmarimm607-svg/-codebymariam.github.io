@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datennetze · Mariam Mohamed</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/lab.css"></head>
+<body>
+<header><a class="logo" href="index.html" aria-label="Mariam Mohamed – Startseite">MM.</a>
+<nav><a href="index.html#projekte">Projekte</a><a href="ueber-mich.html">Über mich</a><a href="index.html#weg">Werdegang</a><a href="#kontakt">Kontakt</a></nav></header>
+<main>
+<div class="intro"><a href="index.html#projekte">← Alle Fächer</a><h1>Datennetze</h1></div><section><small>Portfolio-Demo · Routing und Laufzeiten</small><h2>Welchen Weg nimmt das Paket?</h2><p>Schicke ein Datenpaket vom PC zum Server. Unterbrich anschließend die Verbindung zu A und sende es noch einmal. Was passiert, wenn die letzte Verbindung ausfällt?</p>
+<div class="lab"><label for="cut">Verbindungsausfall </label><select id="cut"><option value="-1">Kein Ausfall</option><option value="0">PC – A</option><option value="2">PC – B</option><option value="4">C – Server</option></select>
+<svg id="map" viewBox="0 0 600 250" text-anchor="middle" font-size="19" role="img" aria-label="Netzplan mit zwei Wegen über A oder B zu C und zum Server"></svg>
+<p id="route" aria-live="polite"></p><button id="send">Paket senden →</button></div>
+<p>Die Zahlen geben die simulierte Laufzeit jeder Verbindung in Millisekunden an. Der grüne Weg hat die kleinste Summe. Die Bewegung läuft in Zeitlupe. Beide Routen brauchen C, deshalb ist die letzte Verbindung entscheidend.</p><script src="js/netz.js"></script></section></main>
+<footer id="kontakt"><small>Kontakt · Mariam Mohamed · Nürnberg</small>
+<h2>Schreib mir gerne.</h2>
+<a href="mailto:mmarimm607@gmail.com">mmarimm607@gmail.com ↗</a><br>
+<a href="tel:+4915112356500">+49 151 12356500</a></footer>
+</body></html>

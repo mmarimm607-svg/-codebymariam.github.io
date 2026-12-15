@@ -1,0 +1,19 @@
+.lab{background:#f1e2cf;border-radius:22px;padding:clamp(14px,4vw,40px);margin-top:28px}
+.lab button{margin:8px 4px 8px 0}
+.lab svg{display:block;width:100%;max-width:620px;margin:auto}
+.lab select,.lab textarea{font:inherit;color:inherit;background:#fffaf2;border:1px solid #956c53;border-radius:10px;padding:10px}
+.lab textarea,pre{font:16px/1.6 monospace;width:100%;white-space:pre-wrap;overflow-wrap:anywhere}
+.lab textarea{display:block;margin:12px 0}
+.lab table{border-collapse:collapse;width:100%;text-align:left}
+.lab td,.lab th{padding:10px;border-bottom:1px solid #bca58b;overflow-wrap:anywhere}
+#results{overflow:auto;max-height:420px}
+.preset{background:#fffaf2;color:#532d20}
+#nest{height:400px;position:relative;display:grid;place-items:center;overflow:hidden;border-radius:24px;background:radial-gradient(ellipse,#883137,#391d23 65%,#24151b)}
+#spider{background:none;margin:0;padding:0;z-index:1;border-radius:50%}
+#spider img{width:clamp(128px,30vw,200px);display:block}
+#spider:focus-visible{outline:3px solid white}
+.baby{position:absolute;width:44px;left:calc(50% - 22px);top:calc(50% - 22px);pointer-events:none;animation:fly 1.65s ease-out forwards}
+@keyframes fly{0%{transform:scale(.3)}68%,100%{transform:rotate(var(--a)) translateY(clamp(-165px,-38vw,-114px)) rotate(calc(-1 * var(--a)))}100%{opacity:0}}
+#count{position:absolute;bottom:6px;color:#ffe0cc}
+#dot{fill:#bb312b;stroke:white;stroke-width:3}
+@media(prefers-reduced-motion:reduce){.baby{animation-delay:-1.1s}}

@@ -1,0 +1,24 @@
+[aria-current]{text-decoration:underline;text-underline-offset:6px}
+.story{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:7%;padding:7% 0}
+.story h1{font-size:clamp(54px,7vw,100px)}
+.story p a{text-decoration:underline}
+.story img,.prints img{display:block;width:100%}
+.postcard,figure{padding:10px;background:#fffcf6;box-shadow:0 6px 22px #492c191a}
+.postcard{transform:rotate(3deg);position:relative}
+.postcard:before{content:"";position:absolute;background:#d5b68bb0;width:30%;height:28px;left:35%;top:-12px;transform:rotate(-6deg)}
+.postcard p,figcaption{text-align:center;font:italic 19px/1.35 Georgia,serif;margin:14px 0 6px}
+.kitty{max-width:390px;border-radius:50%;justify-self:center}
+.endpic{border-radius:24px}
+.prints{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:46px 0 16px}
+figure{margin:0;transform:rotate(-1.5deg)}
+figure:nth-child(even){transform:rotate(1.5deg)}
+.prints img{aspect-ratio:4/5;object-fit:cover;cursor:zoom-in}
+figure:last-child img{object-position:center bottom}
+figure:nth-child(3) img{object-position:center top}
+@media(max-width:760px){
+.story{grid-template-columns:100%;gap:30px;padding:44px 0}
+.kitty{max-width:220px;grid-row:2}
+.prints{grid-template-columns:repeat(2,1fr);gap:20px 10px}
+figure{padding:6px}
+figcaption{font-size:15px}
+}
